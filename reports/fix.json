@@ -1,0 +1,57 @@
+{
+  "site": "",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/category/uncategorized/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/hello-world/",
+      "score": 78,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/",
+      "score": 72,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-json/",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
